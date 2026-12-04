@@ -1,0 +1,6 @@
+ollama>=0.4.7,<1.0
+yfinance>=0.2.54
+pandas>=2.2
+streamlit>=1.40
+feedparser>=6.0.11
+requests>=2.32
